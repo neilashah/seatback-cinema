@@ -9,6 +9,15 @@
     "guessYear": "2026"
   },
   {
+    "title": "Miracle on 34th Street",
+    "year": "1994",
+    "tier": "review",
+    "note": "year hint 1994 != top match 1947; 2 candidates \u2014 check remake/original",
+    "guessId": "11881",
+    "guessTitle": "Miracle on 34th Street",
+    "guessYear": "1947"
+  },
+  {
     "title": "Obsession",
     "year": "2025",
     "tier": "review",
@@ -25,23 +34,5 @@
     "guessId": "1260643",
     "guessTitle": "Man on the Run",
     "guessYear": "2026"
-  },
-  {
-    "title": "Silent Friend",
-    "year": "2025",
-    "tier": "review",
-    "note": "year hint 2025 != top match 2026; 2 candidates \u2014 check remake/original",
-    "guessId": "1168719",
-    "guessTitle": "Silent Friend",
-    "guessYear": "2026"
-  },
-  {
-    "title": "The Dog",
-    "year": "2024",
-    "tier": "review",
-    "note": "year hint 2024 != top match 2025; 20 candidates \u2014 check remake/original",
-    "guessId": "1235945",
-    "guessTitle": "The Dog",
-    "guessYear": "2025"
   }
 ]
